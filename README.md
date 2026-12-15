@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/p5-HTML-Lint-Pluggable.svg?branch=master)](https://travis-ci.org/karupanerura/p5-HTML-Lint-Pluggable)
+[![Actions Status](https://github.com/karupanerura/p5-HTML-Lint-Pluggable/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/p5-HTML-Lint-Pluggable/actions)
 # NAME
 
 HTML::Lint::Pluggable - plugin system for HTML::Lint
